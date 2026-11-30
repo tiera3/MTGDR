@@ -1,10 +1,10 @@
 [Settings]
 {
 `       4 init r_wedgeL lay_rL sh_rL sh_r
-# Wedge Reshuffled APC, EVE, KTK, FRF, IKO, STX +lands
-# all lands moved into landslot and scaled up to replace basics
+# Wedge Reshuffled APC, EVE, KTK, FRF, IKO, STX +landslot
+# all lands moved into landslot and scaled up to fill a land slot, making lands 1.13x non-lands of the same rarity
 # bonus slot for FRF (fetchland) STX (lesson and mystical archive)
-    "name": "Wedge reshuffled +lands",
+    "name": "Wedge reshuffled +landslot",
 `       5 init r_wedgeB lay_rB sh_rB sh_r sh_b
 # Wedge Reshuffled APC, EVE, KTK, FRF, IKO, STX inc basic
 # moved KTK gainlands into landslot with FRF gainland and IKO gainlands (already there).
@@ -24,10 +24,9 @@
     "showSheets": true,
     "boostersPerPlayer": 3,
     "layouts": {
-`       3 lay_rL
-"nland":{"weight":91405,"slots":[{"name":"land","count":1,"sheets":[{"name":"comLand##gain","weight":1395530},{"name":"comLand","weight":460675},{"name":"uncLand","weight":162534},{"name":"rarLand","weight":294560}]},{"name":"common","count":10},{"name":"uncommon","count":3},{"name":"rm","count":1,"sheets":[{"name":"rare","weight":279},{"name":"mythic","weight":30}]} ]},
-"bonus":{"weight":38216,"slots":[                                                                                                                                                                                        {"name":"common","count":10},{"name":"uncommon","count":3},{"name":"rm","count":1,"sheets":[{"name":"rare","weight":279},{"name":"mythic","weight":30}]}, {"name":"bonus","count":1,"sheets":[{"name":"comBonus","weight":5172},{"name":"uncBonus","weight":4797},{"name":"rarBonus","weight":2125},{"name":"mytBonus","weight":425}]} ]},
-"coms9":{"weight":15819,"slots":[{"name":"land","count":1,"sheets":[{"name":"comLand##gain","weight":1395530},{"name":"comLand","weight":460675},{"name":"uncLand","weight":162534},{"name":"rarLand","weight":294560}]},{"name":"common","count": 9},{"name":"uncommon","count":3},{"name":"rm","count":1,"sheets":[{"name":"rare","weight":279},{"name":"mythic","weight":30}]}, {"name":"bonus","count":1,"sheets":[{"name":"comBonus","weight":5172},{"name":"uncBonus","weight":4797},{"name":"rarBonus","weight":2125},{"name":"mytBonus","weight":425}]} ]},
+`       2 lay_rL
+"com10":{"weight":181,"slots":[{"name":"land","count":1,"sheets":[{"name":"comLand##gain","weight":2729551},{"name":"comLand","weight":944992},{"name":"uncLand","weight":1637095},{"name":"rarLand","weight":364276}]},{"name":"common","count":10},{"name":"uncommon","count":3},{"name":"rm","count":1,"sheets":[{"name":"rare","weight":279},{"name":"mythic","weight":30}]} ]},
+"bonus":{"weight":107,"slots":[{"name":"land","count":1,"sheets":[{"name":"comLand##gain","weight":2729551},{"name":"comLand","weight":944992},{"name":"uncLand","weight":1637095},{"name":"rarLand","weight":364276}]},{"name":"common","count": 9},{"name":"uncommon","count":3},{"name":"rm","count":1,"sheets":[{"name":"rare","weight":279},{"name":"mythic","weight":30}]}, {"name":"bonus","count":1,"sheets":[{"name":"comBonus","weight":5172},{"name":"uncBonus","weight":4797},{"name":"rarBonus","weight":2125},{"name":"mytBonus","weight":425}]} ]},
 `       4 lay_rB
 "cland":{"weight":27907,"slots":[{"name":"comLand","count":1},{"name":"common","count":10}, {"name":"uncommon","count":3}, {"name":"rm","count":1,"sheets":[{"name":"rare","weight":618},{"name":"mythic","weight":60}]} ]},
 "bonus":{"weight":19889,"slots":[                             {"name":"common","count":10}, {"name":"uncommon","count":3}, {"name":"rm","count":1,"sheets":[{"name":"rare","weight":618},{"name":"mythic","weight":60}]}, {"name":"bonus","count":1,"sheets":[{"name":"comBonus","weight":5670},{"name":"uncBonus","weight":7235},{"name":"rarBonus","weight":2929},{"name":"mytBonus","weight":581}]} ]},
@@ -89,21 +88,21 @@
 `       end
     },"predeterminedLayouts": [[
 `       1 sh_rL
-"nland","bonus","coms9"
+"com10","bonus"
 `       1 sh_rB
 "cland","bonus","basic","coms9"
 `       1 sh_x
 "uEVE","uKTK","uFRF","uIKO"
     ],[
 `       1 sh_rL
-"nland","bonus","coms9"
+"com10","bonus"
 `       1 sh_rB
 "cland","bonus","basic","coms9"
 `       1 sh_x
 "uEVE","uKTK","uFRF","uIKO"
     ],[
 `       1 sh_rL
-"nland","bonus","coms9"
+"com10","bonus"
 `       1 sh_rB
 "cland","bonus","basic","coms9"
 `       1 sh_x
