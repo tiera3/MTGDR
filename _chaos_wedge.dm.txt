@@ -20,11 +20,11 @@
     "layouts": {
 `       4 lay_r
 "cland":{"weight":27907,"slots":[{"name":"comLand","count":1},{"name":"common","count":10}, {"name":"uncommon","count":3}, {"name":"rm","count":1,"sheets":[{"name":"rare","weight":618},{"name":"mythic","weight":60}]} ]},
-"bonus":{"weight":23177,"slots":[                             {"name":"common","count":10}, {"name":"uncommon","count":3}, {"name":"rm","count":1,"sheets":[{"name":"rare","weight":618},{"name":"mythic","weight":60}]}, {"name":"bonus","count":1,"sheets":[{"name":"common##bonus","weight":5670},{"name":"uncommon##bonus","weight":7235},{"name":"rare##bonus","weight":2929},{"name":"mythic##bonus","weight":581}]} ]},
+"bonus":{"weight":23177,"slots":[                             {"name":"common","count":10}, {"name":"uncommon","count":3}, {"name":"rm","count":1,"sheets":[{"name":"rare","weight":618},{"name":"mythic","weight":60}]}, {"name":"bonus","count":1,"sheets":[{"name":"comBonus","weight":5670},{"name":"uncBonus","weight":7235},{"name":"rarBonus","weight":2929},{"name":"mytBonus","weight":581}]} ]},
 "basic":{"weight":13740,"slots":[                             {"name":"common","count":10}, {"name":"uncommon","count":3}, {"name":"rm","count":1,"sheets":[{"name":"rare","weight":618},{"name":"mythic","weight":60}]}, {"name":"basic","count":1} ]},
 "coms9":{"weight": 3288,"slots":[{"name":"comLand","count":1},{"name":"common","count": 9}, {"name":"uncommon","count":3}, {"name":"rm","count":1,"sheets":[{"name":"rare","weight":618},{"name":"mythic","weight":60}]}, {"name":"basic","count":1} ]},
 `       * lay_x
-"uEVE":{"weight":4,"slots":[{"name":"comL","count":1,"sheets":[{"name":"common##apcX","weight":694},{"name":"common##eveX","weight":4475},{"name":"common##ktkX","weight":378},{"name":"common##frfX","weight":288},{"name":"common##ikoX","weight":206},{"name":"common##stxX","weight":976},{"name":"basic##ktk","weight":4848},{"name":"basic##iko","weight":202},{"name":"common##ktkL","weight":4800},{"name":"comLand##iko","weight":4646},{"name":"common##stxL","weight":2727},{"name":"comLand##frf","weight":4646},{"name":"rarLand##frf","weight":202} ]}
+"uEVE":{"weight":4,"slots":[{"name":"comL","count":1,"sheets":[{"name":"common##apcX","weight":694},{"name":"common##eveX","weight":4475},{"name":"common##ktkX","weight":378},{"name":"common##frfX","weight":288},{"name":"common##ikoX","weight":206},{"name":"common##stxX","weight":976},{"name":"basic##ktk","weight":4848},{"name":"basic##iko","weight":202},{"name":"comLand##ktk","weight":4800},{"name":"comLand##iko","weight":4646},{"name":"comLand##stx","weight":2727},{"name":"comLand##frf","weight":4646},{"name":"rarLand##frf","weight":202} ]}
                           , {"name":"comW","count":1,"sheets":[{"name":"common##apcW","weight":61},{"name":"common##eveW","weight":55},{"name":"common##ktkW","weight":61},{"name":"common##frfW","weight":61},{"name":"common##ikoW","weight":61},{"name":"common##stxW","weight":61} ]}
                           , {"name":"com","count":1,"sheets":[{"name":"common##apcW","weight":18058},{"name":"common##ktkW","weight":13086},{"name":"common##frfW","weight":18826},{"name":"common##ikoW","weight":19926},{"name":"common##stxW","weight":2496},{"name":"common##apcU","weight":18058},{"name":"common##ktkU","weight":13086},{"name":"common##frfU","weight":18826},{"name":"common##ikoU","weight":19926},{"name":"common##stxU","weight":2496},{"name":"common##apcB","weight":18058},{"name":"common##ktkB","weight":13086},{"name":"common##frfB","weight":18826},{"name":"common##ikoB","weight":19926},{"name":"common##stxB","weight":2496},{"name":"common##apcR","weight":18058},{"name":"common##ktkR","weight":13086},{"name":"common##frfR","weight":18826},{"name":"common##ikoR","weight":19926},{"name":"common##stxR","weight":2496},{"name":"common##apcG","weight":18058},{"name":"common##ktkG","weight":13086},{"name":"common##frfG","weight":18826},{"name":"common##ikoG","weight":19926},{"name":"common##stxG","weight":2496},{"name":"common##apcX","weight":33190},{"name":"common##eveX","weight":98175},{"name":"common##ktkX","weight":18070},{"name":"common##frfX","weight":13830},{"name":"common##ikoX","weight":9860},{"name":"common##stxX","weight":46675} ]}
                           , {"name":"comU","count":1,"sheets":[{"name":"common##apcU","weight":61},{"name":"common##eveU","weight":55},{"name":"common##ktkU","weight":61},{"name":"common##frfU","weight":61},{"name":"common##ikoU","weight":61},{"name":"common##stxU","weight":61} ]}
@@ -34,10 +34,10 @@
                           , {"name":"comR","count":1,"sheets":[{"name":"common##apcR","weight":61},{"name":"common##eveR","weight":55},{"name":"common##ktkR","weight":61},{"name":"common##frfR","weight":61},{"name":"common##ikoR","weight":61},{"name":"common##stxR","weight":61} ]}
                           , {"name":"com","count":1,"sheets":[{"name":"common##apcW","weight":18058},{"name":"common##ktkW","weight":13086},{"name":"common##frfW","weight":18826},{"name":"common##ikoW","weight":19926},{"name":"common##stxW","weight":2496},{"name":"common##apcU","weight":18058},{"name":"common##ktkU","weight":13086},{"name":"common##frfU","weight":18826},{"name":"common##ikoU","weight":19926},{"name":"common##stxU","weight":2496},{"name":"common##apcB","weight":18058},{"name":"common##ktkB","weight":13086},{"name":"common##frfB","weight":18826},{"name":"common##ikoB","weight":19926},{"name":"common##stxB","weight":2496},{"name":"common##apcR","weight":18058},{"name":"common##ktkR","weight":13086},{"name":"common##frfR","weight":18826},{"name":"common##ikoR","weight":19926},{"name":"common##stxR","weight":2496},{"name":"common##apcG","weight":18058},{"name":"common##ktkG","weight":13086},{"name":"common##frfG","weight":18826},{"name":"common##ikoG","weight":19926},{"name":"common##stxG","weight":2496},{"name":"common##apcX","weight":33190},{"name":"common##eveX","weight":98175},{"name":"common##ktkX","weight":18070},{"name":"common##frfX","weight":13830},{"name":"common##ikoX","weight":9860},{"name":"common##stxX","weight":46675} ]}
                           , {"name":"comG","count":1,"sheets":[{"name":"common##apcG","weight":61},{"name":"common##eveG","weight":55},{"name":"common##ktkG","weight":61},{"name":"common##frfG","weight":61},{"name":"common##ikoG","weight":61},{"name":"common##stxG","weight":61} ]}
-                          , {"name":"bonus","count":1,"sheets":[{"name":"common##apcW","weight":31155},{"name":"common##ktkW","weight":22445},{"name":"common##frfW","weight":32495},{"name":"common##ikoW","weight":34505},{"name":"common##stxW","weight":4355},{"name":"common##apcU","weight":31155},{"name":"common##ktkU","weight":22445},{"name":"common##frfU","weight":32495},{"name":"common##ikoU","weight":34505},{"name":"common##stxU","weight":4355},{"name":"common##apcB","weight":31155},{"name":"common##ktkB","weight":22445},{"name":"common##frfB","weight":32495},{"name":"common##ikoB","weight":34505},{"name":"common##stxB","weight":4355},{"name":"common##apcR","weight":31155},{"name":"common##ktkR","weight":22445},{"name":"common##frfR","weight":32495},{"name":"common##ikoR","weight":34505},{"name":"common##stxR","weight":4355},{"name":"common##apcG","weight":31155},{"name":"common##ktkG","weight":22445},{"name":"common##frfG","weight":32495},{"name":"common##ikoG","weight":34505},{"name":"common##stxG","weight":4355},{"name":"common##apcX","weight":395970},{"name":"common##eveX","weight":1172165},{"name":"common##ktkX","weight":215740},{"name":"common##frfX","weight":165155},{"name":"common##ikoX","weight":117585},{"name":"common##stxX","weight":556770},{"name":"comLesson##stx","weight":572670},{"name":"uncomLesson##stx","weight":189375},{"name":"rarLesson##stx","weight":45450},{"name":"mytLesson##stx","weight":4545},{"name":"uncArchive##sta","weight":541360},{"name":"rarArchive##sta","weight":216544},{"name":"mytArchive##sta","weight":54136} ]}
+                          , {"name":"bonus","count":1,"sheets":[{"name":"common##apcW","weight":31155},{"name":"common##ktkW","weight":22445},{"name":"common##frfW","weight":32495},{"name":"common##ikoW","weight":34505},{"name":"common##stxW","weight":4355},{"name":"common##apcU","weight":31155},{"name":"common##ktkU","weight":22445},{"name":"common##frfU","weight":32495},{"name":"common##ikoU","weight":34505},{"name":"common##stxU","weight":4355},{"name":"common##apcB","weight":31155},{"name":"common##ktkB","weight":22445},{"name":"common##frfB","weight":32495},{"name":"common##ikoB","weight":34505},{"name":"common##stxB","weight":4355},{"name":"common##apcR","weight":31155},{"name":"common##ktkR","weight":22445},{"name":"common##frfR","weight":32495},{"name":"common##ikoR","weight":34505},{"name":"common##stxR","weight":4355},{"name":"common##apcG","weight":31155},{"name":"common##ktkG","weight":22445},{"name":"common##frfG","weight":32495},{"name":"common##ikoG","weight":34505},{"name":"common##stxG","weight":4355},{"name":"common##apcX","weight":395970},{"name":"common##eveX","weight":1172165},{"name":"common##ktkX","weight":215740},{"name":"common##frfX","weight":165155},{"name":"common##ikoX","weight":117585},{"name":"common##stxX","weight":556770},{"name":"comLesson##stx","weight":572670},{"name":"uncLesson##stx","weight":189375},{"name":"rarLesson##stx","weight":45450},{"name":"mytLesson##stx","weight":4545},{"name":"uncArchive##sta","weight":541360},{"name":"rarArchive##sta","weight":216544},{"name":"mytArchive##sta","weight":54136} ]}
                           , {"name":"unc","count":1,"sheets":[{"name":"uncommon##apc","weight":1},{"name":"uncommon##eve","weight":1} ]}, {"name":"unc","count":1,"sheets":[{"name":"uncommon##ktk","weight":1} ]}, {"name":"unc","count":1,"sheets":[{"name":"uncommon##frf","weight":1},{"name":"uncommon##iko","weight":1},{"name":"uncommon##stx","weight":1} ]}
                           , {"name":"rm","count":1,"sheets":[{"name":"rare##apc","weight":35816},{"name":"rare##eve","weight":35816},{"name":"rare##ktk","weight":31376},{"name":"mythic##ktk","weight":4440},{"name":"rare##frf","weight":31339},{"name":"mythic##frf","weight":4477},{"name":"rare##iko","weight":31376},{"name":"mythic##iko","weight":4440},{"name":"rare##stx","weight":30976},{"name":"mythic##stx","weight":4840} ]} ]},
-"uKTK":{"weight":6,"slots":[{"name":"comL","count":1,"sheets":[{"name":"common##apcX","weight":694},{"name":"common##eveX","weight":4475},{"name":"common##ktkX","weight":378},{"name":"common##frfX","weight":288},{"name":"common##ikoX","weight":206},{"name":"common##stxX","weight":976},{"name":"basic##ktk","weight":4848},{"name":"basic##iko","weight":202},{"name":"common##ktkL","weight":4800},{"name":"comLand##iko","weight":4646},{"name":"common##stxL","weight":2727},{"name":"comLand##frf","weight":4646},{"name":"rarLand##frf","weight":202} ]}
+"uKTK":{"weight":6,"slots":[{"name":"comL","count":1,"sheets":[{"name":"common##apcX","weight":694},{"name":"common##eveX","weight":4475},{"name":"common##ktkX","weight":378},{"name":"common##frfX","weight":288},{"name":"common##ikoX","weight":206},{"name":"common##stxX","weight":976},{"name":"basic##ktk","weight":4848},{"name":"basic##iko","weight":202},{"name":"comLand##ktk","weight":4800},{"name":"comLand##iko","weight":4646},{"name":"comLand##stx","weight":2727},{"name":"comLand##frf","weight":4646},{"name":"rarLand##frf","weight":202} ]}
                           , {"name":"comW","count":1,"sheets":[{"name":"common##apcW","weight":61},{"name":"common##eveW","weight":55},{"name":"common##ktkW","weight":61},{"name":"common##frfW","weight":61},{"name":"common##ikoW","weight":61},{"name":"common##stxW","weight":61} ]}
                           , {"name":"com","count":1,"sheets":[{"name":"common##apcW","weight":18058},{"name":"common##ktkW","weight":13086},{"name":"common##frfW","weight":18826},{"name":"common##ikoW","weight":19926},{"name":"common##stxW","weight":2496},{"name":"common##apcU","weight":18058},{"name":"common##ktkU","weight":13086},{"name":"common##frfU","weight":18826},{"name":"common##ikoU","weight":19926},{"name":"common##stxU","weight":2496},{"name":"common##apcB","weight":18058},{"name":"common##ktkB","weight":13086},{"name":"common##frfB","weight":18826},{"name":"common##ikoB","weight":19926},{"name":"common##stxB","weight":2496},{"name":"common##apcR","weight":18058},{"name":"common##ktkR","weight":13086},{"name":"common##frfR","weight":18826},{"name":"common##ikoR","weight":19926},{"name":"common##stxR","weight":2496},{"name":"common##apcG","weight":18058},{"name":"common##ktkG","weight":13086},{"name":"common##frfG","weight":18826},{"name":"common##ikoG","weight":19926},{"name":"common##stxG","weight":2496},{"name":"common##apcX","weight":33190},{"name":"common##eveX","weight":98175},{"name":"common##ktkX","weight":18070},{"name":"common##frfX","weight":13830},{"name":"common##ikoX","weight":9860},{"name":"common##stxX","weight":46675} ]}
                           , {"name":"comU","count":1,"sheets":[{"name":"common##apcU","weight":61},{"name":"common##eveU","weight":55},{"name":"common##ktkU","weight":61},{"name":"common##frfU","weight":61},{"name":"common##ikoU","weight":61},{"name":"common##stxU","weight":61} ]}
@@ -47,10 +47,10 @@
                           , {"name":"comR","count":1,"sheets":[{"name":"common##apcR","weight":61},{"name":"common##eveR","weight":55},{"name":"common##ktkR","weight":61},{"name":"common##frfR","weight":61},{"name":"common##ikoR","weight":61},{"name":"common##stxR","weight":61} ]}
                           , {"name":"com","count":1,"sheets":[{"name":"common##apcW","weight":18058},{"name":"common##ktkW","weight":13086},{"name":"common##frfW","weight":18826},{"name":"common##ikoW","weight":19926},{"name":"common##stxW","weight":2496},{"name":"common##apcU","weight":18058},{"name":"common##ktkU","weight":13086},{"name":"common##frfU","weight":18826},{"name":"common##ikoU","weight":19926},{"name":"common##stxU","weight":2496},{"name":"common##apcB","weight":18058},{"name":"common##ktkB","weight":13086},{"name":"common##frfB","weight":18826},{"name":"common##ikoB","weight":19926},{"name":"common##stxB","weight":2496},{"name":"common##apcR","weight":18058},{"name":"common##ktkR","weight":13086},{"name":"common##frfR","weight":18826},{"name":"common##ikoR","weight":19926},{"name":"common##stxR","weight":2496},{"name":"common##apcG","weight":18058},{"name":"common##ktkG","weight":13086},{"name":"common##frfG","weight":18826},{"name":"common##ikoG","weight":19926},{"name":"common##stxG","weight":2496},{"name":"common##apcX","weight":33190},{"name":"common##eveX","weight":98175},{"name":"common##ktkX","weight":18070},{"name":"common##frfX","weight":13830},{"name":"common##ikoX","weight":9860},{"name":"common##stxX","weight":46675} ]}
                           , {"name":"comG","count":1,"sheets":[{"name":"common##apcG","weight":61},{"name":"common##eveG","weight":55},{"name":"common##ktkG","weight":61},{"name":"common##frfG","weight":61},{"name":"common##ikoG","weight":61},{"name":"common##stxG","weight":61} ]}
-                          , {"name":"bonus","count":1,"sheets":[{"name":"common##apcW","weight":31155},{"name":"common##ktkW","weight":22445},{"name":"common##frfW","weight":32495},{"name":"common##ikoW","weight":34505},{"name":"common##stxW","weight":4355},{"name":"common##apcU","weight":31155},{"name":"common##ktkU","weight":22445},{"name":"common##frfU","weight":32495},{"name":"common##ikoU","weight":34505},{"name":"common##stxU","weight":4355},{"name":"common##apcB","weight":31155},{"name":"common##ktkB","weight":22445},{"name":"common##frfB","weight":32495},{"name":"common##ikoB","weight":34505},{"name":"common##stxB","weight":4355},{"name":"common##apcR","weight":31155},{"name":"common##ktkR","weight":22445},{"name":"common##frfR","weight":32495},{"name":"common##ikoR","weight":34505},{"name":"common##stxR","weight":4355},{"name":"common##apcG","weight":31155},{"name":"common##ktkG","weight":22445},{"name":"common##frfG","weight":32495},{"name":"common##ikoG","weight":34505},{"name":"common##stxG","weight":4355},{"name":"common##apcX","weight":395970},{"name":"common##eveX","weight":1172165},{"name":"common##ktkX","weight":215740},{"name":"common##frfX","weight":165155},{"name":"common##ikoX","weight":117585},{"name":"common##stxX","weight":556770},{"name":"comLesson##stx","weight":572670},{"name":"uncomLesson##stx","weight":189375},{"name":"rarLesson##stx","weight":45450},{"name":"mytLesson##stx","weight":4545},{"name":"uncArchive##sta","weight":541360},{"name":"rarArchive##sta","weight":216544},{"name":"mytArchive##sta","weight":54136} ]}
+                          , {"name":"bonus","count":1,"sheets":[{"name":"common##apcW","weight":31155},{"name":"common##ktkW","weight":22445},{"name":"common##frfW","weight":32495},{"name":"common##ikoW","weight":34505},{"name":"common##stxW","weight":4355},{"name":"common##apcU","weight":31155},{"name":"common##ktkU","weight":22445},{"name":"common##frfU","weight":32495},{"name":"common##ikoU","weight":34505},{"name":"common##stxU","weight":4355},{"name":"common##apcB","weight":31155},{"name":"common##ktkB","weight":22445},{"name":"common##frfB","weight":32495},{"name":"common##ikoB","weight":34505},{"name":"common##stxB","weight":4355},{"name":"common##apcR","weight":31155},{"name":"common##ktkR","weight":22445},{"name":"common##frfR","weight":32495},{"name":"common##ikoR","weight":34505},{"name":"common##stxR","weight":4355},{"name":"common##apcG","weight":31155},{"name":"common##ktkG","weight":22445},{"name":"common##frfG","weight":32495},{"name":"common##ikoG","weight":34505},{"name":"common##stxG","weight":4355},{"name":"common##apcX","weight":395970},{"name":"common##eveX","weight":1172165},{"name":"common##ktkX","weight":215740},{"name":"common##frfX","weight":165155},{"name":"common##ikoX","weight":117585},{"name":"common##stxX","weight":556770},{"name":"comLesson##stx","weight":572670},{"name":"uncLesson##stx","weight":189375},{"name":"rarLesson##stx","weight":45450},{"name":"mytLesson##stx","weight":4545},{"name":"uncArchive##sta","weight":541360},{"name":"rarArchive##sta","weight":216544},{"name":"mytArchive##sta","weight":54136} ]}
                           , {"name":"unc","count":1,"sheets":[{"name":"uncommon##apc","weight":1},{"name":"uncommon##eve","weight":1} ]}, {"name":"unc","count":1,"sheets":[{"name":"uncommon##ktk","weight":1} ]}, {"name":"unc","count":1,"sheets":[{"name":"uncommon##frf","weight":1},{"name":"uncommon##iko","weight":1},{"name":"uncommon##stx","weight":1} ]}
                           , {"name":"rm","count":1,"sheets":[{"name":"rare##apc","weight":35816},{"name":"rare##eve","weight":35816},{"name":"rare##ktk","weight":31376},{"name":"mythic##ktk","weight":4440},{"name":"rare##frf","weight":31339},{"name":"mythic##frf","weight":4477},{"name":"rare##iko","weight":31376},{"name":"mythic##iko","weight":4440},{"name":"rare##stx","weight":30976},{"name":"mythic##stx","weight":4840} ]} ]},
-"uFRF":{"weight":6,"slots":[{"name":"comL","count":1,"sheets":[{"name":"common##apcX","weight":694},{"name":"common##eveX","weight":4475},{"name":"common##ktkX","weight":378},{"name":"common##frfX","weight":288},{"name":"common##ikoX","weight":206},{"name":"common##stxX","weight":976},{"name":"basic##ktk","weight":4848},{"name":"basic##iko","weight":202},{"name":"common##ktkL","weight":4800},{"name":"comLand##iko","weight":4646},{"name":"common##stxL","weight":2727},{"name":"comLand##frf","weight":4646},{"name":"rarLand##frf","weight":202} ]}
+"uFRF":{"weight":6,"slots":[{"name":"comL","count":1,"sheets":[{"name":"common##apcX","weight":694},{"name":"common##eveX","weight":4475},{"name":"common##ktkX","weight":378},{"name":"common##frfX","weight":288},{"name":"common##ikoX","weight":206},{"name":"common##stxX","weight":976},{"name":"basic##ktk","weight":4848},{"name":"basic##iko","weight":202},{"name":"comLand##ktk","weight":4800},{"name":"comLand##iko","weight":4646},{"name":"comLand##stx","weight":2727},{"name":"comLand##frf","weight":4646},{"name":"rarLand##frf","weight":202} ]}
                           , {"name":"comW","count":1,"sheets":[{"name":"common##apcW","weight":61},{"name":"common##eveW","weight":55},{"name":"common##ktkW","weight":61},{"name":"common##frfW","weight":61},{"name":"common##ikoW","weight":61},{"name":"common##stxW","weight":61} ]}
                           , {"name":"com","count":1,"sheets":[{"name":"common##apcW","weight":18058},{"name":"common##ktkW","weight":13086},{"name":"common##frfW","weight":18826},{"name":"common##ikoW","weight":19926},{"name":"common##stxW","weight":2496},{"name":"common##apcU","weight":18058},{"name":"common##ktkU","weight":13086},{"name":"common##frfU","weight":18826},{"name":"common##ikoU","weight":19926},{"name":"common##stxU","weight":2496},{"name":"common##apcB","weight":18058},{"name":"common##ktkB","weight":13086},{"name":"common##frfB","weight":18826},{"name":"common##ikoB","weight":19926},{"name":"common##stxB","weight":2496},{"name":"common##apcR","weight":18058},{"name":"common##ktkR","weight":13086},{"name":"common##frfR","weight":18826},{"name":"common##ikoR","weight":19926},{"name":"common##stxR","weight":2496},{"name":"common##apcG","weight":18058},{"name":"common##ktkG","weight":13086},{"name":"common##frfG","weight":18826},{"name":"common##ikoG","weight":19926},{"name":"common##stxG","weight":2496},{"name":"common##apcX","weight":33190},{"name":"common##eveX","weight":98175},{"name":"common##ktkX","weight":18070},{"name":"common##frfX","weight":13830},{"name":"common##ikoX","weight":9860},{"name":"common##stxX","weight":46675} ]}
                           , {"name":"comU","count":1,"sheets":[{"name":"common##apcU","weight":61},{"name":"common##eveU","weight":55},{"name":"common##ktkU","weight":61},{"name":"common##frfU","weight":61},{"name":"common##ikoU","weight":61},{"name":"common##stxU","weight":61} ]}
@@ -60,10 +60,10 @@
                           , {"name":"comR","count":1,"sheets":[{"name":"common##apcR","weight":61},{"name":"common##eveR","weight":55},{"name":"common##ktkR","weight":61},{"name":"common##frfR","weight":61},{"name":"common##ikoR","weight":61},{"name":"common##stxR","weight":61} ]}
                           , {"name":"com","count":1,"sheets":[{"name":"common##apcW","weight":18058},{"name":"common##ktkW","weight":13086},{"name":"common##frfW","weight":18826},{"name":"common##ikoW","weight":19926},{"name":"common##stxW","weight":2496},{"name":"common##apcU","weight":18058},{"name":"common##ktkU","weight":13086},{"name":"common##frfU","weight":18826},{"name":"common##ikoU","weight":19926},{"name":"common##stxU","weight":2496},{"name":"common##apcB","weight":18058},{"name":"common##ktkB","weight":13086},{"name":"common##frfB","weight":18826},{"name":"common##ikoB","weight":19926},{"name":"common##stxB","weight":2496},{"name":"common##apcR","weight":18058},{"name":"common##ktkR","weight":13086},{"name":"common##frfR","weight":18826},{"name":"common##ikoR","weight":19926},{"name":"common##stxR","weight":2496},{"name":"common##apcG","weight":18058},{"name":"common##ktkG","weight":13086},{"name":"common##frfG","weight":18826},{"name":"common##ikoG","weight":19926},{"name":"common##stxG","weight":2496},{"name":"common##apcX","weight":33190},{"name":"common##eveX","weight":98175},{"name":"common##ktkX","weight":18070},{"name":"common##frfX","weight":13830},{"name":"common##ikoX","weight":9860},{"name":"common##stxX","weight":46675} ]}
                           , {"name":"comG","count":1,"sheets":[{"name":"common##apcG","weight":61},{"name":"common##eveG","weight":55},{"name":"common##ktkG","weight":61},{"name":"common##frfG","weight":61},{"name":"common##ikoG","weight":61},{"name":"common##stxG","weight":61} ]}
-                          , {"name":"bonus","count":1,"sheets":[{"name":"common##apcW","weight":31155},{"name":"common##ktkW","weight":22445},{"name":"common##frfW","weight":32495},{"name":"common##ikoW","weight":34505},{"name":"common##stxW","weight":4355},{"name":"common##apcU","weight":31155},{"name":"common##ktkU","weight":22445},{"name":"common##frfU","weight":32495},{"name":"common##ikoU","weight":34505},{"name":"common##stxU","weight":4355},{"name":"common##apcB","weight":31155},{"name":"common##ktkB","weight":22445},{"name":"common##frfB","weight":32495},{"name":"common##ikoB","weight":34505},{"name":"common##stxB","weight":4355},{"name":"common##apcR","weight":31155},{"name":"common##ktkR","weight":22445},{"name":"common##frfR","weight":32495},{"name":"common##ikoR","weight":34505},{"name":"common##stxR","weight":4355},{"name":"common##apcG","weight":31155},{"name":"common##ktkG","weight":22445},{"name":"common##frfG","weight":32495},{"name":"common##ikoG","weight":34505},{"name":"common##stxG","weight":4355},{"name":"common##apcX","weight":395970},{"name":"common##eveX","weight":1172165},{"name":"common##ktkX","weight":215740},{"name":"common##frfX","weight":165155},{"name":"common##ikoX","weight":117585},{"name":"common##stxX","weight":556770},{"name":"comLesson##stx","weight":572670},{"name":"uncomLesson##stx","weight":189375},{"name":"rarLesson##stx","weight":45450},{"name":"mytLesson##stx","weight":4545},{"name":"uncArchive##sta","weight":541360},{"name":"rarArchive##sta","weight":216544},{"name":"mytArchive##sta","weight":54136} ]}
+                          , {"name":"bonus","count":1,"sheets":[{"name":"common##apcW","weight":31155},{"name":"common##ktkW","weight":22445},{"name":"common##frfW","weight":32495},{"name":"common##ikoW","weight":34505},{"name":"common##stxW","weight":4355},{"name":"common##apcU","weight":31155},{"name":"common##ktkU","weight":22445},{"name":"common##frfU","weight":32495},{"name":"common##ikoU","weight":34505},{"name":"common##stxU","weight":4355},{"name":"common##apcB","weight":31155},{"name":"common##ktkB","weight":22445},{"name":"common##frfB","weight":32495},{"name":"common##ikoB","weight":34505},{"name":"common##stxB","weight":4355},{"name":"common##apcR","weight":31155},{"name":"common##ktkR","weight":22445},{"name":"common##frfR","weight":32495},{"name":"common##ikoR","weight":34505},{"name":"common##stxR","weight":4355},{"name":"common##apcG","weight":31155},{"name":"common##ktkG","weight":22445},{"name":"common##frfG","weight":32495},{"name":"common##ikoG","weight":34505},{"name":"common##stxG","weight":4355},{"name":"common##apcX","weight":395970},{"name":"common##eveX","weight":1172165},{"name":"common##ktkX","weight":215740},{"name":"common##frfX","weight":165155},{"name":"common##ikoX","weight":117585},{"name":"common##stxX","weight":556770},{"name":"comLesson##stx","weight":572670},{"name":"uncLesson##stx","weight":189375},{"name":"rarLesson##stx","weight":45450},{"name":"mytLesson##stx","weight":4545},{"name":"uncArchive##sta","weight":541360},{"name":"rarArchive##sta","weight":216544},{"name":"mytArchive##sta","weight":54136} ]}
                           , {"name":"unc","count":1,"sheets":[{"name":"uncommon##apc","weight":1},{"name":"uncommon##eve","weight":1} ]}, {"name":"unc","count":1,"sheets":[{"name":"uncommon##ktk","weight":1} ]}, {"name":"unc","count":1,"sheets":[{"name":"uncommon##frf","weight":1},{"name":"uncommon##iko","weight":1},{"name":"uncommon##stx","weight":1} ]}
                           , {"name":"rm","count":1,"sheets":[{"name":"rare##apc","weight":35816},{"name":"rare##eve","weight":35816},{"name":"rare##ktk","weight":31376},{"name":"mythic##ktk","weight":4440},{"name":"rare##frf","weight":31339},{"name":"mythic##frf","weight":4477},{"name":"rare##iko","weight":31376},{"name":"mythic##iko","weight":4440},{"name":"rare##stx","weight":30976},{"name":"mythic##stx","weight":4840} ]} ]},
-"uIKO":{"weight":4,"slots":[{"name":"comL","count":1,"sheets":[{"name":"common##apcX","weight":694},{"name":"common##eveX","weight":4475},{"name":"common##ktkX","weight":378},{"name":"common##frfX","weight":288},{"name":"common##ikoX","weight":206},{"name":"common##stxX","weight":976},{"name":"basic##ktk","weight":4848},{"name":"basic##iko","weight":202},{"name":"common##ktkL","weight":4800},{"name":"comLand##iko","weight":4646},{"name":"common##stxL","weight":2727},{"name":"comLand##frf","weight":4646},{"name":"rarLand##frf","weight":202} ]}
+"uIKO":{"weight":4,"slots":[{"name":"comL","count":1,"sheets":[{"name":"common##apcX","weight":694},{"name":"common##eveX","weight":4475},{"name":"common##ktkX","weight":378},{"name":"common##frfX","weight":288},{"name":"common##ikoX","weight":206},{"name":"common##stxX","weight":976},{"name":"basic##ktk","weight":4848},{"name":"basic##iko","weight":202},{"name":"comLand##ktk","weight":4800},{"name":"comLand##iko","weight":4646},{"name":"comLand##stx","weight":2727},{"name":"comLand##frf","weight":4646},{"name":"rarLand##frf","weight":202} ]}
                           , {"name":"comW","count":1,"sheets":[{"name":"common##apcW","weight":61},{"name":"common##eveW","weight":55},{"name":"common##ktkW","weight":61},{"name":"common##frfW","weight":61},{"name":"common##ikoW","weight":61},{"name":"common##stxW","weight":61} ]}
                           , {"name":"com","count":1,"sheets":[{"name":"common##apcW","weight":18058},{"name":"common##ktkW","weight":13086},{"name":"common##frfW","weight":18826},{"name":"common##ikoW","weight":19926},{"name":"common##stxW","weight":2496},{"name":"common##apcU","weight":18058},{"name":"common##ktkU","weight":13086},{"name":"common##frfU","weight":18826},{"name":"common##ikoU","weight":19926},{"name":"common##stxU","weight":2496},{"name":"common##apcB","weight":18058},{"name":"common##ktkB","weight":13086},{"name":"common##frfB","weight":18826},{"name":"common##ikoB","weight":19926},{"name":"common##stxB","weight":2496},{"name":"common##apcR","weight":18058},{"name":"common##ktkR","weight":13086},{"name":"common##frfR","weight":18826},{"name":"common##ikoR","weight":19926},{"name":"common##stxR","weight":2496},{"name":"common##apcG","weight":18058},{"name":"common##ktkG","weight":13086},{"name":"common##frfG","weight":18826},{"name":"common##ikoG","weight":19926},{"name":"common##stxG","weight":2496},{"name":"common##apcX","weight":33190},{"name":"common##eveX","weight":98175},{"name":"common##ktkX","weight":18070},{"name":"common##frfX","weight":13830},{"name":"common##ikoX","weight":9860},{"name":"common##stxX","weight":46675} ]}
                           , {"name":"comU","count":1,"sheets":[{"name":"common##apcU","weight":61},{"name":"common##eveU","weight":55},{"name":"common##ktkU","weight":61},{"name":"common##frfU","weight":61},{"name":"common##ikoU","weight":61},{"name":"common##stxU","weight":61} ]}
@@ -73,11 +73,26 @@
                           , {"name":"comR","count":1,"sheets":[{"name":"common##apcR","weight":61},{"name":"common##eveR","weight":55},{"name":"common##ktkR","weight":61},{"name":"common##frfR","weight":61},{"name":"common##ikoR","weight":61},{"name":"common##stxR","weight":61} ]}
                           , {"name":"com","count":1,"sheets":[{"name":"common##apcW","weight":18058},{"name":"common##ktkW","weight":13086},{"name":"common##frfW","weight":18826},{"name":"common##ikoW","weight":19926},{"name":"common##stxW","weight":2496},{"name":"common##apcU","weight":18058},{"name":"common##ktkU","weight":13086},{"name":"common##frfU","weight":18826},{"name":"common##ikoU","weight":19926},{"name":"common##stxU","weight":2496},{"name":"common##apcB","weight":18058},{"name":"common##ktkB","weight":13086},{"name":"common##frfB","weight":18826},{"name":"common##ikoB","weight":19926},{"name":"common##stxB","weight":2496},{"name":"common##apcR","weight":18058},{"name":"common##ktkR","weight":13086},{"name":"common##frfR","weight":18826},{"name":"common##ikoR","weight":19926},{"name":"common##stxR","weight":2496},{"name":"common##apcG","weight":18058},{"name":"common##ktkG","weight":13086},{"name":"common##frfG","weight":18826},{"name":"common##ikoG","weight":19926},{"name":"common##stxG","weight":2496},{"name":"common##apcX","weight":33190},{"name":"common##eveX","weight":98175},{"name":"common##ktkX","weight":18070},{"name":"common##frfX","weight":13830},{"name":"common##ikoX","weight":9860},{"name":"common##stxX","weight":46675} ]}
                           , {"name":"comG","count":1,"sheets":[{"name":"common##apcG","weight":61},{"name":"common##eveG","weight":55},{"name":"common##ktkG","weight":61},{"name":"common##frfG","weight":61},{"name":"common##ikoG","weight":61},{"name":"common##stxG","weight":61} ]}
-                          , {"name":"bonus","count":1,"sheets":[{"name":"common##apcW","weight":31155},{"name":"common##ktkW","weight":22445},{"name":"common##frfW","weight":32495},{"name":"common##ikoW","weight":34505},{"name":"common##stxW","weight":4355},{"name":"common##apcU","weight":31155},{"name":"common##ktkU","weight":22445},{"name":"common##frfU","weight":32495},{"name":"common##ikoU","weight":34505},{"name":"common##stxU","weight":4355},{"name":"common##apcB","weight":31155},{"name":"common##ktkB","weight":22445},{"name":"common##frfB","weight":32495},{"name":"common##ikoB","weight":34505},{"name":"common##stxB","weight":4355},{"name":"common##apcR","weight":31155},{"name":"common##ktkR","weight":22445},{"name":"common##frfR","weight":32495},{"name":"common##ikoR","weight":34505},{"name":"common##stxR","weight":4355},{"name":"common##apcG","weight":31155},{"name":"common##ktkG","weight":22445},{"name":"common##frfG","weight":32495},{"name":"common##ikoG","weight":34505},{"name":"common##stxG","weight":4355},{"name":"common##apcX","weight":395970},{"name":"common##eveX","weight":1172165},{"name":"common##ktkX","weight":215740},{"name":"common##frfX","weight":165155},{"name":"common##ikoX","weight":117585},{"name":"common##stxX","weight":556770},{"name":"comLesson##stx","weight":572670},{"name":"uncomLesson##stx","weight":189375},{"name":"rarLesson##stx","weight":45450},{"name":"mytLesson##stx","weight":4545},{"name":"uncArchive##sta","weight":541360},{"name":"rarArchive##sta","weight":216544},{"name":"mytArchive##sta","weight":54136} ]}
+                          , {"name":"bonus","count":1,"sheets":[{"name":"common##apcW","weight":31155},{"name":"common##ktkW","weight":22445},{"name":"common##frfW","weight":32495},{"name":"common##ikoW","weight":34505},{"name":"common##stxW","weight":4355},{"name":"common##apcU","weight":31155},{"name":"common##ktkU","weight":22445},{"name":"common##frfU","weight":32495},{"name":"common##ikoU","weight":34505},{"name":"common##stxU","weight":4355},{"name":"common##apcB","weight":31155},{"name":"common##ktkB","weight":22445},{"name":"common##frfB","weight":32495},{"name":"common##ikoB","weight":34505},{"name":"common##stxB","weight":4355},{"name":"common##apcR","weight":31155},{"name":"common##ktkR","weight":22445},{"name":"common##frfR","weight":32495},{"name":"common##ikoR","weight":34505},{"name":"common##stxR","weight":4355},{"name":"common##apcG","weight":31155},{"name":"common##ktkG","weight":22445},{"name":"common##frfG","weight":32495},{"name":"common##ikoG","weight":34505},{"name":"common##stxG","weight":4355},{"name":"common##apcX","weight":395970},{"name":"common##eveX","weight":1172165},{"name":"common##ktkX","weight":215740},{"name":"common##frfX","weight":165155},{"name":"common##ikoX","weight":117585},{"name":"common##stxX","weight":556770},{"name":"comLesson##stx","weight":572670},{"name":"uncLesson##stx","weight":189375},{"name":"rarLesson##stx","weight":45450},{"name":"mytLesson##stx","weight":4545},{"name":"uncArchive##sta","weight":541360},{"name":"rarArchive##sta","weight":216544},{"name":"mytArchive##sta","weight":54136} ]}
                           , {"name":"unc","count":1,"sheets":[{"name":"uncommon##apc","weight":1},{"name":"uncommon##eve","weight":1} ]}, {"name":"unc","count":1,"sheets":[{"name":"uncommon##ktk","weight":1} ]}, {"name":"unc","count":1,"sheets":[{"name":"uncommon##frf","weight":1},{"name":"uncommon##iko","weight":1},{"name":"uncommon##stx","weight":1} ]}
                           , {"name":"rm","count":1,"sheets":[{"name":"rare##apc","weight":35816},{"name":"rare##eve","weight":35816},{"name":"rare##ktk","weight":31376},{"name":"mythic##ktk","weight":4440},{"name":"rare##frf","weight":31339},{"name":"mythic##frf","weight":4477},{"name":"rare##iko","weight":31376},{"name":"mythic##iko","weight":4440},{"name":"rare##stx","weight":30976},{"name":"mythic##stx","weight":4840} ]} ]},
 `       end
-    }
+    },"predeterminedLayouts": [[
+`       1 sh_r
+"cland","bonus","basic","coms9"
+`       1 sh_x
+"uEVE","uKTK","uFRF","uIKO"
+    ],[
+`       1 sh_r
+"cland","bonus","basic","coms9"
+`       1 sh_x
+"uEVE","uKTK","uFRF","uIKO"
+    ],[
+`       1 sh_r
+"cland","bonus","basic","coms9"
+`       1 sh_x
+"uEVE","uKTK","uFRF","uIKO"
+    ]]
 }
 
 `       1 sh_r
@@ -616,19 +631,19 @@ Campus Guide (STX) 252
 Cogwork Archivist (STX) 254
 Excavated Wall (STX) 255
 Letter of Acceptance (STX) 256
+
+`       1 sh_r
+[comLand]
 `       1 sh_x
-[common##stxL]
+[comLand##stx]
 Archway Commons (STX) 263
 Lorehold Campus (STX) 268
 Prismari Campus (STX) 270
 Quandrix Campus (STX) 271
 Silverquill Campus (STX) 273
 Witherbloom Campus (STX) 275
-
-`       1 sh_r
-[comLand]
 `       1 sh_x
-[common##ktkL]
+[comLand##ktk]
 Bloodfell Caves (KTK) 229
 Blossoming Sands (KTK) 231
 Dismal Backwater (KTK) 232
@@ -651,6 +666,7 @@ Swiftwater Cliffs (FRF) 172
 Thornwood Falls (FRF) 173
 Tranquil Cove (FRF) 174
 Wind-Scarred Crag (FRF) 175
+`       1 sh_x
 [comLand##iko]
 Bloodfell Caves (IKO) 243
 Blossoming Sands (IKO) 244
@@ -663,6 +679,9 @@ Thornwood Falls (IKO) 256
 Tranquil Cove (IKO) 257
 Wind-Scarred Crag (IKO) 258
 
+`       1 sh_r
+[comBonus]
+`       1 sh_x
 [comLesson##stx]
 Environmental Sciences (STX) 1
 Expanded Anatomy (STX) 2
@@ -674,6 +693,9 @@ Inkling Summoning (STX) 195
 Pest Summoning (STX) 211
 Spirit Summoning (STX) 236
 
+`       1 sh_r
+[uncommon]
+`       1 sh_x
 [uncommon##apc]
 Coalition Flag (APC) 2
 Dega Sanctuary (APC) 5
@@ -719,6 +741,7 @@ Brass Herald (APC) 133
 Dodecapod (APC) 134
 Dragon Arch (APC) 135
 Emblazoned Golem (APC) 136
+`       2 sh_x
 
 [uncommon##eve]
 Endure (EVE) 5
@@ -781,6 +804,7 @@ Invert the Skies (EVE) 155
 Selkie Hedge-Mage (EVE) 158
 Sturdy Hatchling (EVE) 163
 Wistful Selkie (EVE) 165
+`       2 sh_x
 
 [uncommon##ktk]
 Abzan Battle Priest (KTK) 1
@@ -863,6 +887,7 @@ Nomad Outpost (KTK) 237
 Opulent Palace (KTK) 238
 Sandsteppe Citadel (KTK) 241
 Tomb of the Spirit Dragon (KTK) 245
+`       2 sh_x
 
 [uncommon##frf]
 Channel Harm (FRF) 7
@@ -925,6 +950,7 @@ Hero's Blade (FRF) 160
 Hewed Stone Retainers (FRF) 161
 Pilgrim of the Fires (FRF) 162
 Ugin's Construct (FRF) 164
+`       2 sh_x
 
 [uncommon##iko]
 Fight as One (IKO) 12
@@ -1007,6 +1033,7 @@ Ketria Crystal (IKO) 236
 Raugrin Crystal (IKO) 238
 Savai Crystal (IKO) 239
 Zagoth Crystal (IKO) 242
+`       2 sh_x
 
 [uncommon##stx]
 Clever Lumimancer (STX) 10
@@ -1089,12 +1116,18 @@ Expressive Iteration (STX) 379
 Mortality Spear (STX) 380
 Rip Apart (STX) 381
 Decisive Denial (STX) 382
-[uncomLesson##stx]
+
+`       1 sh_r
+[uncBonus]
+`       1 sh_x
+[uncLesson##stx]
 Reduce to Memory (STX) 25
 Mercurial Transformation (STX) 47
 Necrotic Fumes (STX) 78
 Start from Scratch (STX) 114
 Containment Breach (STX) 125
+`       2 sh_x
+
 [uncArchive##sta]
 Defiant Strike (STA) 3
 Divine Gambit (STA) 4
@@ -1115,6 +1148,9 @@ Adventurous Impulse (STA) 49
 Cultivate (STA) 51
 Snakeskin Veil (STA) 57
 
+`       1 sh_r
+[rare]
+`       1 sh_x
 [rare##apc]
 Degavolver (APC) 6
 False Dawn (APC) 10
@@ -1160,6 +1196,7 @@ Caves of Koilos (APC) 140
 Llanowar Wastes (APC) 141
 Shivan Reef (APC) 142
 Yavimaya Coast (APC) 143
+`       1 sh_x
 [rare##eve]
 Archon of Justice (EVE) 1
 Endless Horizons (EVE) 4
@@ -1221,6 +1258,7 @@ Flooded Grove (EVE) 177
 Rugged Prairie (EVE) 178
 Springjack Pasture (EVE) 179
 Twilight Mire (EVE) 180
+`       1 sh_x
 [rare##ktk]
 End Hostilities (KTK) 8
 Herald of Anafenza (KTK) 12
@@ -1275,6 +1313,7 @@ Flooded Strand (KTK) 233
 Polluted Delta (KTK) 239
 Windswept Heath (KTK) 248
 Wooded Foothills (KTK) 249
+`       1 sh_x
 [rare##frf]
 Citadel Siege (FRF) 8
 Daghatar the Adamant (FRF) 9
@@ -1311,12 +1350,7 @@ Ojutai, Soul of Winter (FRF) 156
 Silumgar, the Drifting Death (FRF) 157
 Scroll of the Masters (FRF) 163
 Crucible of the Spirit Dragon (FRF) 167
-[rarLand##frf]
-Bloodstained Mire (KTK) 230
-Flooded Strand (KTK) 233
-Polluted Delta (KTK) 239
-Windswept Heath (KTK) 248
-Wooded Foothills (KTK) 249
+`       1 sh_x
 [rare##iko]
 Cubwarden (IKO) 7
 Drannith Magistrate (IKO) 11
@@ -1371,6 +1405,7 @@ Ketria Triome (IKO) 250
 Raugrin Triome (IKO) 251
 Savai Triome (IKO) 253
 Zagoth Triome (IKO) 259
+`       1 sh_x
 [rare##stx]
 Wandering Archaic // Explore the Vastlands (STX) 6
 Devastating Mastery (STX) 14
@@ -1436,12 +1471,24 @@ Hall of Oracles (STX) 267
 Necroblossom Snarl (STX) 269
 Shineshadow Snarl (STX) 272
 Vineglimmer Snarl (STX) 274
+
+`       1 sh_r
+[rarBonus]
+`       1 sh_x
+[rarLand##frf]
+Bloodstained Mire (KTK) 230
+Flooded Strand (KTK) 233
+Polluted Delta (KTK) 239
+Windswept Heath (KTK) 248
+Wooded Foothills (KTK) 249
+`       1 sh_x
 [rarLesson##stx]
 Academic Probation (STX) 7
 Basic Conjuration (STX) 120
 Confront the Past (STX) 67
 Illuminate History (STX) 108
 Teachings of the Archaics (STX) 57
+`       1 sh_x
 [rarArchive##sta]
 Ephemerate (STA) 5
 Gift of Estates (STA) 6
@@ -1474,6 +1521,9 @@ Growth Spiral (STA) 61
 Lightning Helix (STA) 62
 Putrefy (STA) 63
 
+`       1 sh_r
+[mythic]
+`       1 sh_x
 [mythic##ktk]
 Wingmate Roc (KTK) 31
 Clever Impersonator (KTK) 34
@@ -1490,6 +1540,7 @@ Sorin, Solemn Visitor (KTK) 202
 Surrak Dragonclaw (KTK) 206
 Zurgo Helmsmasher (KTK) 214
 Ugin's Nexus (KTK) 227
+`       1 sh_x
 [mythic##frf]
 Ugin, the Spirit Dragon (FRF) 1
 Monastery Mentor (FRF) 20
@@ -1501,6 +1552,7 @@ Ghastly Conscription (FRF) 70
 Shaman of the Great Hunt (FRF) 113
 Warden of the First Tree (FRF) 143
 Whisperwood Elemental (FRF) 145
+`       1 sh_x
 [mythic##iko]
 Luminous Broodmoth (IKO) 21
 Lukka, Coppercoat Outcast (IKO) 125
@@ -1517,6 +1569,7 @@ Snapdax, Apex of the Hunt (IKO) 209
 Vadrok, Apex of Thunder (IKO) 214
 Winota, Joiner of Forces (IKO) 216
 Fiend Artisan (IKO) 220
+`       1 sh_x
 [mythic##stx]
 Mavinda, Students' Advocate (STX) 21
 Professor Onyx (STX) 83
@@ -1538,8 +1591,13 @@ Magma Opus (STX) 203
 Shadrix Silverquill (STX) 230
 Tanazir Quandrix (STX) 240
 Velomachus Lorehold (STX) 245
+
+`       1 sh_r
+[mytBonus]
+`       1 sh_x
 [mytLesson##stx]
 Mascot Exhibition (STX) 5
+`       1 sh_x
 [mytArchive##sta]
 Approach of the Second Sun (STA) 1
 Day of Judgment (STA) 2
@@ -1557,6 +1615,9 @@ Channel (STA) 50
 Natural Order (STA) 54
 Primal Command (STA) 55
 
+`       1 sh_r
+[basic]
+`       1 sh_x
 [basic##ktk]
 Plains (KTK) 250
 Plains (KTK) 251
@@ -1578,6 +1639,7 @@ Forest (KTK) 266
 Forest (KTK) 267
 Forest (KTK) 268
 Forest (KTK) 269
+`       1 sh_x
 [basic##iko]
 Plains (IKO) 260
 Plains (IKO) 261
