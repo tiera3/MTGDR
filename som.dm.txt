@@ -50,7 +50,7 @@
 # NPH colour 5(77.25%)4(99.43%)3(100%)...(-B:5.19%,-R:5.05%,-U:4.53%,-W:4.35%,-G:4.20%)
 # SOM colour 5(32.82%)4(84.77%)3(99.25%)2(100.00%)...(-W:17.89%,-U:16.68%,-B:16.66%,-R:16.47%,-G:15.46%)
     "name": "nph/ | /som cu(A) inc foil [-f SOM]",
-`      4 init b_nphAn back_13som lay_nphAn p1_nphAn p2_a_nphAn lay_somAn p3_somAn c_nphA u_nphA r_nph l_nph c_somA u_somA r_som l_som
+`      4 init b_nphAn back_13som lay_nphAn p1_nphAn p2_s_nphAn lay_somAn p3_somAn c_nphA u_nphA r_nph l_nph c_somA u_somA r_som l_som
 # spotlight - New Phyrexia (A) nofoil
 # NPH colour 5(79.63%)4(99.62%)3(100%)...(-B:4.64%,-R:4.53%,-U:4.04%,-W:3.86%,-G:3.68%)
 # SOM colour 5(32.82%)4(84.77%)3(99.25%)2(100.00%)...(-W:17.89%,-U:16.68%,-B:16.66%,-R:16.47%,-G:15.46%)
